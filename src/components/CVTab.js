@@ -59,7 +59,13 @@ export default function CVTab() {
       <h3 className="text-2xl font-semibold text-gray-700 mb-6">{translations.works}</h3>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-        {films.map((film) => (
+        {films.sort((a, b) => {
+          const parsedA = parseInt(a.year)
+          const parsedB = parseInt(b.year)
+          if (parsedA > parsedB) return -1
+          else if (parsedA < parsedB) return 1
+          return 0
+        }).map((film) => (
           <div
             key={film.id}
             className="flex flex-col sm:flex-row bg-white border border-gray-200 rounded-lg overflow-hidden"
@@ -87,6 +93,11 @@ export default function CVTab() {
                   <p className="text-sm text-gray-500">{translations.role}</p>
                   <p className="text-gray-700">{translations[film.role]}</p>
                 </div>
+                {film.link && (
+                  <div className="col-span-2">
+                    <a className="text-gray-700" href={film.link} target="_blank">Link↗</a>
+                  </div>
+                )}
               </div>
             </div>
           </div>

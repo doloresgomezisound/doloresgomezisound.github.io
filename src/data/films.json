@@ -118,5 +118,57 @@
         "type": "documentary",
         "role": "soundRecordist",
         "posterUrl": "/images/posters/fuerza_del_rio.png"
+    },
+    {
+        "id": 16,
+        "title": "Maridaje",
+        "year": "2023",
+        "type": "thesisShortFilm",
+        "role": "foleyRecordist",
+        "posterUrl": "/images/posters/maridaje.jpg",
+        "link": "https://vimeo.com/895854479"
+    },
+    {
+        "id": 17,
+        "title": "Afroargentina",
+        "year": "2025",
+        "type": "documentary",
+        "role": "soundRecordist",
+        "posterUrl": "/images/posters/afroargentina.jpg"
+    },
+    {
+        "id": 18,
+        "title": "Publicidad Charly por Charly",
+        "year": "2026",
+        "type": "advertisement",
+        "role": "soundRecordist",
+        "posterUrl": "/images/posters/charlyporcharly.jpeg",
+        "link": "https://www.youtube.com/shorts/G0kVvMWXiB4"
+    },
+    {
+        "id": 19,
+        "title": "Bajo la Superficie",
+        "year": "2023",
+        "type": "thesisShortFilm",
+        "role": "soundDirector",
+        "posterUrl": "/images/posters/placeholder.webp"
+    },
+    {
+        "id": 20,
+        "title": "Gordon: Detrás de Cámara",
+        "year": "2025",
+        "type": "behindScene",
+        "role": "soundRecordistPostproduction",
+        "posterUrl": "/images/posters/gordon.jpg",
+        "link": "https://www.youtube.com/watch?v=J4_dtlca4fc"
+    },
+    {
+        "id": 21,
+        "title": "Vídeo institucional: K&S Films España",
+        "year": "2026",
+        "type": "institutional",
+        "role": "soundRecordist",
+        "posterUrl": "/images/posters/insud.jpg",
+        "link": "https://www.youtube.com/watch?v=Cp7i6iApsh4&list=PLf1uRmEHBvMk"
     }
 ]

@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from "react"
 
 export default function PicturesTab({ images }) {
+  console.log(images);
   const [selectedImage, setSelectedImage] = useState(null)
   const modalRef = useRef(null)
   const previousFocusRef = useRef(null)
